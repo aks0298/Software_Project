@@ -1,0 +1,103 @@
+{
+  "status": {
+    "success": true,
+    "code": 200,
+    "message": ""
+  },
+  "data": {
+    "id": 84906,
+    "email": "ks040904@gmail.com",
+    "password": null,
+    "firstName": "Akshit",
+    "secondName": "Singla",
+    "profileName": "Aks0192",
+    "profileViews": 0,
+    "imageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFXNFQcPiIsWwUgfovQFUf5PsnwfFuZWm8bHTA1BAJNhKv0Q=s96-c",
+    "userDetails": {
+      "email": "aks040904@gmail.com",
+      "socialLogin": true,
+      "githubProfile": null,
+      "userPersonalDetails": {
+        "bio": null,
+        "country": "India",
+        "college": "",
+        "degree": "Bachelor of Engineering",
+        "branch": "Computer Science",
+        "imageUrl": null,
+        "yearOfGraduation": "2027",
+        "jobPreference": 0,
+        "collegeDetails": {
+          "id": "676321c72a7094ce517acadc",
+          "collegeName": "Thapar Institute of Engineering and Technology"
+        }
+      },
+      "socialMediaProfileList": null
+    },
+    "profileVisibilityConfig": {
+      "email": "aks040904@gmail.com",
+      "profileVisibility": 2,
+      "platformProfileConfigList": [
+        {
+          "platform": "leetcode",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "geeksforgeeks",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "codechef",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "codeforces",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "interviewbit",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "codestudio",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "hackerrank",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "atcoder",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        },
+        {
+          "platform": "tuf",
+          "platformEnabled": false,
+          "dsaEnabled": null,
+          "contestEnabled": null
+        }
+      ]
+    },
+    "platformProfiles": {
+      "id": "aks040904@gmail.com",
+      "platformProfiles": []
+    },
+    "createdAt": 1761037118000,
+    "updatedAt": 1761037138000
+  }
+}
